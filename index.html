@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mike Roulston</title>
+    <meta
+      name="description"
+      content="Mike Roulston is a Unix developer in British Columbia, working on Fig, a polished, minimal FreeBSD desktop for Framework laptops."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="canonical" href="https://mikeroulston.com/" />
+    <link rel="icon" href="/favicon.ico?v=4" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4" />
+    <style>
+      @font-face {
+        font-family: "Alegreya";
+        src: url("https://cdn.mikeroulston.com/fonts/Alegreya-Regular.woff2")
+          format("woff2");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Alegreya";
+        src: url("https://cdn.mikeroulston.com/fonts/Alegreya-Medium.woff2")
+          format("woff2");
+        font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: "Alegreya";
+        src: url("https://cdn.mikeroulston.com/fonts/Alegreya-Italic.woff2")
+          format("woff2");
+        font-weight: 400;
+        font-style: italic;
+        font-display: swap;
+      }
+      :root {
+        --bg: #faf8f5;
+        --text: #1f1d1a;
+        --muted: #6b665e;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #191816;
+          --text: #e8e4dd;
+          --muted: #9a948a;
+        }
+        body {
+          -webkit-font-smoothing: antialiased;
+          -moz-osx-font-smoothing: grayscale;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Alegreya", Georgia, serif;
+        font-size: 18px;
+        line-height: 1.7;
+      }
+      main {
+        max-width: 34em;
+        margin: 0 auto;
+        padding: 4rem 1.25rem 3rem;
+      }
+      img {
+        display: block;
+        width: 128px;
+        height: 128px;
+        margin-bottom: 1.5rem;
+      }
+      h1 {
+        font-size: 2rem;
+        font-weight: 500;
+        line-height: 1.1;
+        margin: 0;
+      }
+      .descriptor {
+        font-style: italic;
+        color: var(--muted);
+        margin: 0.25rem 0 2rem;
+      }
+      h2 {
+        font-size: 1.2em;
+        font-weight: 500;
+        margin: 2.25rem 0 0.5rem;
+      }
+      p {
+        margin: 0 0 1rem;
+      }
+      a {
+        color: inherit;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        text-decoration-thickness: 1px;
+      }
+      a:hover {
+        text-decoration-thickness: 2px;
+      }
+      ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img
+        src="https://cdn.mikeroulston.com/img/mike.jpg"
+        srcset="
+          https://cdn.mikeroulston.com/img/mike-1x.jpg 1x,
+          https://cdn.mikeroulston.com/img/mike-2x.jpg 2x,
+          https://cdn.mikeroulston.com/img/mike-3x.jpg 3x,
+          https://cdn.mikeroulston.com/img/mike-4x.jpg 4x
+        "
+        width="128"
+        height="128"
+        alt="Mike Roulston"
+        fetchpriority="high"
+      />
+      <h1>Mike Roulston</h1>
+      <p class="descriptor">Unix Developer</p>
+
+      <p>
+        I’m a software developer in British Columbia. I currently spend my days
+        working on web performance, and my evenings making FreeBSD run
+        beautifully on Framework laptops.
+      </p>
+
+      <h2>Fig</h2>
+      <p>
+        <a href="https://figprovisions.org">Fig</a> is a set of packages that
+        turns a stock FreeBSD install into a polished, reliable desktop on
+        Framework laptops. It isn’t a separate operating system, just careful
+        configuration and a few small tools on top of it. It’s at an early
+        stage, and I’m building it in the open.
+      </p>
+
+      <h2>Contact</h2>
+      <ul>
+        <li>
+          <a href="mailto:mike@mikeroulston.com">mike@mikeroulston.com</a>
+        </li>
+        <li><a href="https://github.com/mroulston">github.com/mroulston</a></li>
+        <li>
+          <a href="https://github.com/figprovisions"
+            >github.com/figprovisions</a
+          >
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>
