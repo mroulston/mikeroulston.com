@@ -13,10 +13,28 @@
     <link rel="icon" href="/favicon.ico?v=4" sizes="32x32" />
     <link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4" />
-    <link rel="preconnect" href="https://cdn.mikeroulston.com" crossorigin>
-    <link rel="preload" href="https://cdn.mikeroulston.com/fonts/Alegreya-Regular.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="https://cdn.mikeroulston.com/fonts/Alegreya-Medium.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="https://cdn.mikeroulston.com/fonts/Alegreya-Italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preconnect" href="https://cdn.mikeroulston.com" crossorigin />
+    <link
+      rel="preload"
+      href="https://cdn.mikeroulston.com/fonts/Alegreya-Regular.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="https://cdn.mikeroulston.com/fonts/Alegreya-Medium.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="https://cdn.mikeroulston.com/fonts/Alegreya-Italic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <style>
       @font-face {
         font-family: "Alegreya";
@@ -43,16 +61,13 @@
         font-display: block;
       }
       :root {
-        --bg: #faf8f5;
-        --text: #1f1d1a;
-        --muted: #6b665e;
+        color-scheme: light dark;
+        --bg: light-dark(#ffffff, #1d1d20);
+        --text: light-dark(rgb(0 0 6 / 80%), #eeeeee);
+        --muted: light-dark(rgb(0 0 6 / 56%), #9a9a9a);
       }
+
       @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #191816;
-          --text: #e8e4dd;
-          --muted: #9a948a;
-        }
         body {
           -webkit-font-smoothing: antialiased;
           -moz-osx-font-smoothing: grayscale;
